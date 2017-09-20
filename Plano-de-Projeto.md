@@ -44,3 +44,19 @@ O UnBGames é uma plataforma de jogos com o objetivo de armazenar, instalar e di
 ### 1.1.7 Fórum de Coordenadores DEG - UnB  
 
 Este software é uma aplicação mobile com o objetivo de automatizar o processo de reuniões realizadas pelo Decanato da UnB, o que inclui a definição da reunião, votação sobre o tema, preenchimento de formulários e outras atividades que ocorrem durante as reuniões.
+
+## 1.2 Cronograma  
+
+A figura 1 mostra o cronograma a ser executado na primeira parte do projeto, que são as fases de planejamento e definição. O projeto foi iniciado no dia 08 de agosto de 2017 com a definição do time GQM e o primeiro ciclo termina dia 19 de agosto de 2017 com a entrega do primeiro relatório.  
+![Figura 1 - Cronograma do primeiro ciclo](https://raw.githubusercontent.com/wiki/mds-gpp/medicao/imagens/cronograma_ciclo1.png)  
+
+## 1.3 Processo de Gerenciamento  
+
+A prioridade do projeto é coletar interpretar dados dos projetos já citados anteriormente. Por isso todo impedimento deve ser informado ao gerente do projeto para que este possa contorná-lo. Também é importante que toda a equipe gerencie os riscos, a fim de mitigá-los e/ou controlá-los. Os principais riscos estão identificados abaixo.  
+
+|Descrição|Resposta|
+|---------|--------|
+|Desistência de membros da equipe |Reorganizar as atividades de acordo com o cronograma. |
+|Greve na Universidade de Brasília  |Verificar se a disciplina e projeto serão congelados ou não para decidir sobre cronograma e atividades |
+|Ferramentas (github, whatsapp, google drive e de medições) utilizadas indisponíveis |Aguardar retorno das ferramentas. Caso ferramenta seja extinguida, migrar para ferramenta semelhante. |
+|Não conseguir completar atividades no tempo do cronograma | Controlar cronograma. Fazer avaliações de acompanhamento das tarefas. Replanejar. |
