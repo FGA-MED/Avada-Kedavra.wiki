@@ -1,13 +1,13 @@
 **Versão 1.2**
 
 ## Histórico de Revisões
- **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
-| -----      | -----      | -----                    | -----           |
-| 0.1      | 18/09/2017 | Criação e formatação do documento, e criação do objetivo do plano | Giovanne Saraiva|  
-| 0.2      | 19/09/2017 | Elaboração do esqueleto do documento e padrões do RUP | Luiz Guilherme | 
-| 1.0      | 19/09/2017 | Postagem na wiki | Luiz Guilherme |
-| 1.1      | 19/09/2017 | Adição de links na lista de conteúdos | Luiz Guilherme |
-| 1.2      | 19/09/2017 | Finalização do documento a ser apresentado | Luiz Guilherme |
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+| 18/09/2017 | 0.1      | Criação e formatação do documento, e criação do objetivo do plano | Geovanne Saraiva|  
+| 19/09/2017 | 0.2      | Elaboração do esqueleto do documento e padrões do RUP | Luiz Guilherme | 
+| 19/09/2017 | 1.0      | Postagem na wiki | Luiz Guilherme |
+| 19/09/2017 | 1.1      | Adição de links na lista de conteúdos | Luiz Guilherme |
+| 19/09/2017 | 1.2      | Finalização do documento a ser apresentado | Luiz Guilherme |
 
 
 ## Conteúdo
@@ -23,7 +23,6 @@
 1.1	[Modelo para uma métrica primitiva](https://github.com/mds-gpp/medicao/wiki/Plano-de-Medi%C3%A7%C3%A3o#modelo-para-uma-m%C3%A9trica-primitiva)    
 1.	[Anexos](https://github.com/mds-gpp/medicao/wiki/Plano-de-Medi%C3%A7%C3%A3o#anexos)    
 
-# Plano de Medição
 ## Introdução
 ###	Objetivo
 O principal objetivo deste artefato é detalhar e relatar as atividades de medição e análise e oferecer auxílio ao time GQM na tarefa de registro, controle e análise das métricas dos projetos das matérias de MDS/GPP da turma de 1/2017 e assim elencar e avaliar os conhecimentos e evolução dos alunos e maturidade dos projetos no Campus do Gama da Universidade de Brasília.

@@ -1,4 +1,4 @@
-![Github](https://png.icons8.com/ruler/win8/1600)
+<!-- ![Github](https://png.icons8.com/ruler/win8/1600) -->
 
 ## **Sobre**
 * [[Medição e Análise]]
@@ -8,22 +8,22 @@
 
 ### Fase de Planejamento
 * [Time GQM](https://github.com/FGA-MED/Avada-Kedavra/wiki/Time-GQM)
-* [Área alvo de melhorias](https://github.com/FGA-MED/Avada-Kedavra/wiki/%C3%81rea-alvo-de-melhorias)
+* [Área alvo de melhorias](https://github.com/FGA-MED/Avada-Kedavra/wiki/Area-alvo-de-melhorias)
 * [Projeto Escolhido](https://github.com/FGA-MED/Avada-Kedavra/wiki/Projeto-Escolhido)
 * [Plano de Projeto](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-Projeto)
 * [[Treinamento]]
-* [Fundamentação Teórica](https://github.com/FGA-MED/Avada-Kedavra/wiki/Fundamenta%C3%A7%C3%A3o-Te%C3%B3rica)
+* [Fundamentação Teórica](https://github.com/FGA-MED/Avada-Kedavra/wiki/Fundamentação-Teorica)
 
 ### Fase de Definição
-* [Objetivos da medição](https://github.com/FGA-MED/Avada-Kedavra/wiki/Objetivos-da-Medi%C3%A7%C3%A3o)
+* [Objetivos da medição](https://github.com/FGA-MED/Avada-Kedavra/wiki/Objetivos-da-Medicao)
 * [Modelos de Processo de Software](https://github.com/FGA-MED/Avada-Kedavra/wiki/Modelos-de-Processo-de-Software)
 * [[Entrevistas]]
-* [Questões e Hipóteses](https://github.com/FGA-MED/Avada-Kedavra/wiki/Quest%C3%B5es-e-Hip%C3%B3teses)
-* [Métricas Utilizadas](https://github.com/FGA-MED/Avada-Kedavra/wiki/M%C3%A9tricas-Utilizadas)
+* [Questões e Hipóteses](https://github.com/FGA-MED/Avada-Kedavra/wiki/Questoes-e-Hipoteses)
+* [Métricas Utilizadas](https://github.com/FGA-MED/Avada-Kedavra/wiki/Metricas-Utilizadas)
 * [[Consistência das Métricas e Completude]]
 * [Plano GQM](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-GQM)
-* [Plano de Medição](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-Medi%C3%A7%C3%A3o)
-* [Plano de Análise](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-An%C3%A1lise)
+* [Plano de Medição](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-Medicao)
+* [Plano de Análise](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-Analise)
 
 ### Metodologia
 * [[Metodologia utilizada]]

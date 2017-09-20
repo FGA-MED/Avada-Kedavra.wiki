@@ -1,4 +1,4 @@
-# 1. Time GQM
+## 1. Time GQM Formado
 O time GQM possui cinco membros, listados abaixo:  
   1. Emanuel Holanda  
   2. Geovanne Santos
@@ -10,5 +10,5 @@ Em que o membro Geovanne assumirá o papel de _Coach_ (especialista em GQM), o L
 
 Espera-se que o time planeje os programas de medição, execute atividades de definição de medição, verifique e processe os dados disponíveis e prepare a interpretação de dados medidos [1].
 
-# 2. Referências
+## 2. Referências
 [1] VAN SOLINGEN, Rini; BERGHOUT, Egon. The Goal/Question/Metric Method: a practical guide for quality improvement of software development. McGraw-Hill, 1999.
