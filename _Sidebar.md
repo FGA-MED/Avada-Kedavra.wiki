@@ -1,7 +1,7 @@
 ![Github](https://png.icons8.com/ruler/win8/1600)
 
 ## **Sobre**
-* [Medição e Análise](https://github.com/about)
+* [[Medição e Análise]]
 * [[Projeto]]
     * [[Políticas de Repositório]]
     * [[Home Page (Github Pages)]]
