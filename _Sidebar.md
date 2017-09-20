@@ -1,4 +1,4 @@
-<!-- ![Github](https://png.icons8.com/ruler/win8/1600) -->
+![Github](https://png.icons8.com/ruler/win8/1600)
 
 ## **Sobre**
 * [[Medição e Análise]]
