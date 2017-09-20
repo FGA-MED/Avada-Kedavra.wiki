@@ -4,7 +4,7 @@ O time GQM possui cinco membros, listados abaixo:
   2. Geovanne Santos
   3. Lucas Oliveira
   4. Luiz Guilherme
-  5. Miguel Horta
+  5. Miguel Nery
 
 Em que o membro Geovanne assumirá o papel de _Coach_ (especialista em GQM), o Luiz, o de Gerente (responsável pela continuação do programa de medição) e os demais membros serão os Engenheiros de Suporte (que deverão ajudar nas atividades de medição).  
 
