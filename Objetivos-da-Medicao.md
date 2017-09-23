@@ -1,5 +1,5 @@
 ## Introdução
-Uma conjunto de métricas precisas é sem sentido enquanto os dados não apontarem para uma análise e que possa ser utilizado para prever eventos futuros, definir os objetivos da medição é um passo importante para decidir quais métricas serão utilizadas e quais planos serão adotados para a realização do projeto proposto.
+Um conjunto de métricas precisas é sem sentido enquanto os dados não apontarem para um objetivo, definir os objetivos da medição é um passo importante para decidir quais métricas serão utilizadas e quais planos serão adotados para a realização do projeto proposto.
 
 Para uma medição adequada, são definidos pontos-chave, que são metas nesse tipo de abordagem orientada à objetivos, como é o caso. Os pontos chave para uma medição precisa e possivelmente interessantes são as seguintes:
 
@@ -10,15 +10,20 @@ Para uma medição adequada, são definidos pontos-chave, que são metas nesse t
 * [Formalização das metas de medição](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#formaliza%C3%A7%C3%A3o-das-metas-de-medi%C3%A7%C3%A3o). 
 
 ## Identificar os objetivos do projeto
-Objetivo de medição - Garantir a precisão e consistência do planejamento
+Basili et al(1994) descreve um template para auxiliar na identificação de objetivos de medição especificando a proposta, a perspectiva e o contexto. Esse modelo será o utilizado para a especificação de objetivos.  
 
-Analisar os dados ṕlanejados pelo grupo com o objetivo de melhorar a precisão das estimativas feitas, com a interpretação dos membros da equipe de Medição e Análise.
+|  |  |
+|---------|--------|
+|**Analisar** |os softwares de GPP/MDS do perído 1/2017 |
+|**Para a proposta de** |entender |
+|**Com respeito a** |qualidade dos softwares produzidos |
+|**Do ponto de vista da** |manuntenabilidade |
+|**No contexto das** |disciplinas GPP/MDS |
+
 
 ## Identificar o que deve ser aprendido e ensinado
-A principal coisa a ser aprendida é o modo como o GQL(Goal-Question-Metric) funciona, o fluxo top-down, e as ferramentas necessárias para capturar os dados das métricas.<br />
--Coveralls é a responsável por análise de códigos de teste, onde iremos coletar a cobertura de testes e verificar o desempenho do grupo.<br />
--O github é a ferramenta utilizada para o controle de versão e acesso remoto ao software da equipe, além de ser o centro capaz de integrar todas as outras ferramentas, diretamente ou através de integração contínua, utilizando o TravisCI.<br />  
-CLOC é um software que será integrado ao TravisCI, sendo responsável por calcular quantas linhas do código são de comentários, fazendo com que possamos deduzir o quão bem documentado o código está.<br />
+A principal coisa a ser aprendida é o modo como o GQM(Goal-Question-Metric) funciona, o fluxo top-down, e as ferramentas necessárias para capturar os dados das métricas.<br />
+
 ## Justificativa
 O processo de medir um software ajuda na identificação de pontos positivos e falhos da organização, na tomada de decisão baseada em fatos e a prever melhor a entrega de produtos, assim como no ciclo da melhoria de processo, o que torna todo o gerenciamento mais controlável e previsível, como em casos reais a qualidade do produto influencia diretamente na competitividade de mercado, principalmente em satisfazer as necessidades e requisitos dos clientes, a medição se tornou um dos fundamentos básicos para garantir a entrega segura do sistema, existe várias razões para que as empresas adotem esse comportamento de medir um processo, tais como: avaliar o andamento do projeto em relação aos planos, direcionar ações baseado nas informações coletadas e analisadas, identificar gargalos no processo que possam vir a causar impedimentos ou queda na qualidade do produto final.<br />
 Quando se pensa em projetar algo no ramo de TI(Tecnologia da Informação) sem testar o código e sem definição de arquitetura e padrões de programação, a empresa terá grandes chances de perder dinheiro e ter que recomeçar todo o processo após certo tempo.
