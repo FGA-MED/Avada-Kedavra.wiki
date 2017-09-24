@@ -12,7 +12,7 @@
 * [Projeto Escolhido](https://github.com/FGA-MED/Avada-Kedavra/wiki/Projeto-Escolhido)
 * [Plano de Projeto](https://github.com/FGA-MED/Avada-Kedavra/wiki/Plano-de-Projeto)
 * [[Treinamento]]
-* [Fundamentação Teórica](https://github.com/FGA-MED/Avada-Kedavra/wiki/Fundamentação-Teorica)
+* [Fundamentação Teórica](https://github.com/FGA-MED/Avada-Kedavra/wiki/Fundamentacao-Teorica)
 
 ### Fase de Definição
 * [Objetivos da medição](https://github.com/FGA-MED/Avada-Kedavra/wiki/Objetivos-da-Medicao)
