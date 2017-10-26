@@ -1,12 +1,14 @@
 ## 1. Time GQM Formado
 O time GQM possui cinco membros, listados abaixo:  
-  1. Emanuel Holanda  
-  2. Geovanne Santos
-  3. Lucas Oliveira
-  4. Luiz Guilherme
-  5. Miguel Nery
+  1. Emanuel Holanda : Engenheiro de Suporte
+  2. Geovanne Santos : Coach
+  3. Lucas Oliveira : Engenheiro de Suporte
+  4. Luiz Guilherme : Gerente
+  5. Miguel Nery : Engenheiro de Suporte
 
-Em que o membro Geovanne assumirá o papel de _Coach_ (especialista em GQM), o Luiz, o de Gerente (responsável pela continuação do programa de medição) e os demais membros serão os Engenheiros de Suporte (que deverão ajudar nas atividades de medição).  
+Coach: especialista em GQM.
+Gerente: responsável pela continuação do programa de medição.
+Engenheiro de Suporte: ajuda nas atividades de medição.
 
 Espera-se que o time planeje os programas de medição, execute atividades de definição de medição, verifique e processe os dados disponíveis e prepare a interpretação de dados medidos [1].
 
